@@ -92,6 +92,6 @@
     "handler-chain": "^0.1.0",
     "react-chain-of-responsibility": "^0.4.0-main.2a72139",
     "react-wrap-with": "0.1.0",
-    "valibot": "1.1.0"
+    "valibot": "1.2.0"
   }
 }
