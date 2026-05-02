@@ -130,7 +130,7 @@
     "classnames": "2.5.1",
     "compute-scroll-into-view": "1.0.20",
     "deep-freeze-strict": "1.1.1",
-    "markdown-it": "13.0.2",
+    "markdown-it": "14.1.1",
     "math-random": "2.0.1",
     "mdast-util-from-markdown": "2.0.2",
     "memoize-one": "6.0.0",
@@ -150,7 +150,7 @@
     "use-reduce-memo": "^0.1.0-main.1384637",
     "use-ref-from": "0.1.0",
     "use-state-with-ref": "0.1.0",
-    "valibot": "1.1.0"
+    "valibot": "1.2.0"
   },
   "peerDependencies": {
     "react": ">= 16.8.6",
